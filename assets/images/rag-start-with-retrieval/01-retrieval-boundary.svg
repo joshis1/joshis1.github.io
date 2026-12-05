@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 628" role="img" aria-labelledby="title desc">
+  <title id="title">Understanding RAG: start with retrieval</title>
+  <desc id="desc">Ingestion: source documents go through chunking and embeddings into a vector index with metadata. Query: a question goes through retrieval using the index and relevant text is passed to a language model to generate an answer. The Python learning exercise covers exact ID lookup and metadata filtering only, not vector similarity or generation.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#52677e"/></marker></defs>
+  <rect width="1200" height="628" rx="20" fill="#f5f8fc"/>
+  <g font-family="Arial, sans-serif" fill="#182b42">
+    <text x="45" y="59" font-size="35" font-weight="700">Understanding RAG: start with retrieval</text>
+    <text x="47" y="90" font-size="19" fill="#52677e">A small Python exercise before adding vector search or an LLM</text>
+    <text x="48" y="135" font-size="16" font-weight="700" fill="#52677e" letter-spacing="2">INGESTION</text>
+    <g stroke="#b8c8d9" stroke-width="2" fill="#ffffff">
+      <rect x="48" y="153" width="225" height="80" rx="10"/><rect x="326" y="153" width="225" height="80" rx="10"/><rect x="604" y="153" width="225" height="80" rx="10"/><rect x="882" y="153" width="270" height="80" rx="10"/>
+    </g>
+    <g font-size="23" font-weight="700" text-anchor="middle"><text x="160" y="200">Documents</text><text x="438" y="200">Chunks</text><text x="716" y="200">Embeddings</text><text x="1017" y="185">Vector index</text></g>
+    <text x="1017" y="211" text-anchor="middle" font-size="17" fill="#52677e">with metadata</text>
+    <g stroke="#52677e" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M273 193 H318"/><path d="M551 193 H596"/><path d="M829 193 H874"/><path d="M1017 233 V257 H462 V301"/></g>
+    <text x="48" y="284" font-size="16" font-weight="700" fill="#52677e" letter-spacing="2">QUERY</text>
+    <g stroke="#b8c8d9" stroke-width="2" fill="#ffffff"><rect x="48" y="309" width="220" height="94" rx="10"/><rect x="656" y="309" width="202" height="94" rx="10"/><rect x="932" y="309" width="220" height="94" rx="10"/></g>
+    <rect x="316" y="309" width="292" height="94" rx="10" fill="#d9f1ed" stroke="#087b70" stroke-width="3"/>
+    <g font-size="22" font-weight="700" text-anchor="middle"><text x="158" y="363">Question</text><text x="462" y="350" fill="#075c55">Retrieve</text><text x="757" y="350">Relevant text</text><text x="1042" y="350">LLM</text></g>
+    <g font-size="16" text-anchor="middle" fill="#52677e"><text x="462" y="377">search + selection</text><text x="757" y="377">source chunks</text><text x="1042" y="377">generated answer</text></g>
+    <g stroke="#52677e" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M268 356 H308"/><path d="M608 356 H648"/><path d="M858 356 H924"/></g>
+    <path d="M462 403 V433" stroke="#087b70" stroke-width="3" stroke-dasharray="6 5" fill="none"/>
+    <rect x="48" y="433" width="1104" height="150" rx="12" fill="#ffffff" stroke="#087b70" stroke-width="2"/>
+    <text x="76" y="468" font-size="18" font-weight="700" fill="#075c55">LOCAL PYTHON EXERCISE — RETRIEVAL BASICS ONLY</text>
+    <text x="76" y="509" font-size="24" font-weight="700">List of documents → exact ID lookup + metadata filter</text>
+    <text x="76" y="544" font-size="19" fill="#52677e">No semantic search, embeddings, AWS deployment or generation in this stage.</text>
+    <text x="76" y="567" font-size="15" fill="#52677e">Conceptual architecture; simplified query path includes query representation and search.</text>
+  </g>
+</svg>
