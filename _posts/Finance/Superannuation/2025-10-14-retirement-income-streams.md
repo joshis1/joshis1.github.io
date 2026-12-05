@@ -2,7 +2,7 @@
 layout: post
 title: "Retirement income streams and ongoing administration"
 description: "Account-based payments, lifetime income and beneficiary changes."
-date: 2026-12-06 08:30:00 +1000
+date: 2025-10-14 08:30:00 +1000
 categories: Finance
 tags: [Superannuation]
 ---

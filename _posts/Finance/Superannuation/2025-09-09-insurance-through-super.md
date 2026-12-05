@@ -2,7 +2,7 @@
 layout: post
 title: "Insurance through superannuation"
 description: "A conceptual map of death, TPD and income protection cover."
-date: 2026-12-06 08:30:00 +1000
+date: 2025-09-09 08:30:00 +1000
 categories: Finance
 tags: [Superannuation]
 ---

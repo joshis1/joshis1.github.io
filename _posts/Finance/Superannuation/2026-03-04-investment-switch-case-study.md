@@ -2,7 +2,7 @@
 layout: post
 title: "When an investment switch is technically correct but the member outcome is wrong"
 description: "An anonymised educational case about intent, evidence and remediation."
-date: 2026-12-06 08:30:00 +1000
+date: 2026-03-04 08:30:00 +1000
 categories: Finance
 tags: [Superannuation]
 ---

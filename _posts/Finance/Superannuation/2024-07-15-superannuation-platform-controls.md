@@ -2,7 +2,7 @@
 layout: post
 title: "Building trustworthy superannuation platforms"
 description: "Connecting the Certificate IV concepts to enterprise technology leadership."
-date: 2026-12-06 08:30:00 +1000
+date: 2024-07-15 08:30:00 +1000
 categories: Finance
 tags: [Superannuation]
 ---

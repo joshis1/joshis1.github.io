@@ -2,7 +2,7 @@
 layout: post
 title: "The Australian superannuation lifecycle"
 description: "A system view of how retirement savings move from contributions to benefits."
-date: 2026-12-06 08:30:00 +1000
+date: 2025-03-11 08:30:00 +1000
 categories: Finance
 tags: [Superannuation]
 ---

@@ -2,7 +2,7 @@
 layout: post
 title: "Professional practice in regulated financial services"
 description: "Connecting professional conduct, governance and Agile delivery."
-date: 2026-12-06 08:30:00 +1000
+date: 2023-11-21 08:30:00 +1000
 categories: Finance
 tags: [Superannuation]
 ---

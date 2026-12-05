@@ -2,7 +2,7 @@
 layout: post
 title: "Investment options and member instructions"
 description: "Understanding diversification, life-stage strategies and investment switches."
-date: 2026-12-06 08:30:00 +1000
+date: 2026-01-10 08:30:00 +1000
 categories: Finance
 tags: [Superannuation]
 ---

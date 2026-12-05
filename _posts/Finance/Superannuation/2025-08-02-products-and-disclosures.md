@@ -2,7 +2,7 @@
 layout: post
 title: "Superannuation products, PDS and TMD"
 description: "Why disclosure and product governance are different responsibilities."
-date: 2026-12-06 08:30:00 +1000
+date: 2025-08-02 08:30:00 +1000
 categories: Finance
 tags: [Superannuation]
 ---
