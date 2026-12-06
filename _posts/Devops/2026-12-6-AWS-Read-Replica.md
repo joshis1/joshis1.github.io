@@ -2,7 +2,7 @@
 layout: post
 title: "Can read replicas reduce operational dependencies between teams?"
 description: "Explore how AWS RDS read replicas can decouple nightly data extraction from production OLTP workloads, reduce database contention and improve team autonomy."
-date: 2026-12-07 07:30:00 +1000
+date: 2026-12-06 07:30:00 +1000
 categories: DevOps
 ---
 
