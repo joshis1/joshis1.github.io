@@ -2,7 +2,7 @@
 layout: post
 title: "Financial education, general advice and personal advice"
 description: "Understanding the boundaries of member assistance."
-date: 2026-12-06 08:30:00 +1000
+date: 2025-12-06 08:30:00 +1000
 categories: Finance
 tags: [Superannuation]
 ---
