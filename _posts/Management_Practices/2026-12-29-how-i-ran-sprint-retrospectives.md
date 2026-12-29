@@ -1,115 +1,83 @@
 ---
 layout: post
-title: "How I Ran Sprint Retrospectives: Whose Time Did We Forget to Plan For?"
-description: "How I used two polls, a timer for each of five stages and a three-action limit to tackle a review delay that started in Sprint Planning."
+title: "Whose Time Did We Forget to Plan For?"
+description: "Several tickets were stuck in review. Here’s how a sprint retrospective changed the question I asked before we chose work in Sprint Planning."
 date: 2026-12-29 11:00:00 +1000
 categories: Management_Practices
-tags: [Agile, Scrum, Sprint-Retrospectives, Sprint-Planning, Continuous-Improvement, Engineering-Leadership, SAFe]
+tags: [Agile, Scrum, Sprint-Retrospectives, Sprint-Planning, Continuous-Improvement, Engineering-Leadership, Value-Stream-Thinking]
 ---
 
-Would you tell the person running your Sprint Retrospective that you’d rather be somewhere else?
+We knew how much work our developers could take on. We didn’t know when the person who had to review it would be free.
 
-I put **Prisoner** on my anonymous Teams poll so people could.
+That came up in a sprint retrospective I ran. Several tickets had reached **In Review** and stayed there. The developers had finished their part, but a business subject matter expert still needed to review the work. Until then, the tickets didn’t meet our Definition of Done.
 
-If I kept raising the same issue sprint after sprint and nothing changed, I might have picked it myself.
+A reminder might have helped with the tickets already on the board. I wanted to know why we kept choosing work that would end up waiting.
 
-One of the most useful changes to come out of a retro I ran was a question I took into Sprint Planning:
+## What the board couldn’t tell me
 
-**When our work is ready for review, will the person who needs to review it have time?**
+Our retros usually took **45–50 minutes**. I chose a theme to suit the sprint. Sometimes we used *Saving the Boat* or *Good, Bad and Ugly*. With *Rose, Bud and Thorn*, I’d walk everyone through three questions:
 
-Here’s how we got there.
+- **Rose:** What went well?
+- **Bud:** What could we try next?
+- **Thorn:** What got in our way?
 
-## 1. Set the stage: give people an honest way in
+Once everyone understood the prompts, I started the timer. Each person wrote their own notes before we discussed them.
 
-I used an anonymous Microsoft Teams poll to ask how people felt about being in the retro that day. I gave them four choices:
+I’d been using Miro, but the team told me they found it easier to write in Confluence. When you ask people what’s getting in their way, you have to be prepared for the answer to be the tool you picked.
 
-- **Explorer:** I’m curious. I want to find out what we can learn.
-- **Shopper:** I’m here to see if there’s something useful I can take away.
-- **Vacationer:** I’m happy to have a break from my usual work.
-- **Prisoner:** I feel obliged to be here. I’d rather be doing something else.
+We went round the team so each person could explain their notes. That’s where I learnt the most.
 
-The distinction that mattered to me was *today*. Someone could be an Explorer one sprint and a Prisoner the next. The poll told me how people felt about that meeting. It couldn’t tell me why.
+Imagine two tickets that have both spent three days in review. On one, the reviewer and developer have been working through feedback together. On the other, nobody has opened it yet. On the board, they look the same.
 
-A useful follow-up is to ask the whole room: *What would make this time worth your while?* Nobody needs to explain their vote.
+Ours were waiting. The business reviewer had other commitments, including work with another team. We’d checked our own capacity in Sprint Planning. We hadn’t asked when the reviewer could fit us in.
 
-I started a timer at the beginning of each stage. As the facilitator, I had a good reason to watch the clock: the more time I spent explaining a board or following one thread, the less time everyone had to decide what to change.
+## Two polls, two different questions
 
-## 2. Gather data: start with what we could see
+In the first poll, we voted on the proposed changes. We chose **up to three actions** and agreed who would take each one. I took the one about reviews.
 
-I varied the boards and prompts. Sometimes the questions were as simple as *What powered us up? What slowed us down?* Another prompt I liked was *“I wish I had…”* It gave people a way to talk about something they’d needed during the sprint.
+If I wrote *“Follow up on reviews”* next to my name, I’d still be waiting for a ticket to get stuck before I did anything. Here’s how I’d put it in the plan:
 
-I used Miro for this part. Then the team gave me feedback on my own process: they found it easier to write notes in Confluence. That was a fair challenge. The five stages helped me facilitate the conversation. The team didn’t need to share my preference for a particular board.
+> Before we choose tickets in Sprint Planning, I’ll check when the business reviewer is free and compare that with when we expect the work to be ready.
 
-In one retro, a pattern stood out. Several tickets had reached **In Review** and stayed there. Development was complete, but a business subject matter expert (SME) still needed to review the work. Until that happened, those tickets didn’t meet our Definition of Done.
+We agreed when to check back and made time for shout-outs. I closed with a second poll. This one was anonymous, in Microsoft Teams:
 
-## 3. Generate insights: whose time had we planned for?
+**How did you feel about today’s retro?**
 
-Sometimes the SME wasn’t available when we needed the review. They had their own commitments, particularly when they worked in another team.
+- **Explorer:** I was curious to see what we could learn.
+- **Shopper:** I wanted a useful idea to take away.
+- **Vacationer:** I was glad to have a break from my usual work.
+- **Prisoner:** I felt I had to be there.
 
-It would have been easy to leave the retro with an action for someone to chase the review. But by the time a ticket reached that column, we’d already made a decision about what we thought we could finish.
+I wanted people to be able to choose *Prisoner* without having to explain their vote. If I’d raised the same issue three sprints running and nothing had changed, I might have picked it myself.
 
-We’d checked our own team’s capacity. We hadn’t checked the capacity of the person we depended on to get the ticket to Done.
+## What changed in Sprint Planning
 
-That gave us a much more useful place to intervene: **while we could still choose what to bring into the sprint**.
+I started checking the reviewer’s planned leave and asking which days they could set aside for us. I learnt to pay as much attention to the day as I did to the number of hours.
 
-## 4. Decide what to do: vote on the actions
+Say the reviewer has two hours free on Monday. The ticket won’t be ready until Thursday. I could put those two hours into our capacity spreadsheet and the numbers would add up. **The ticket would still wait.**
 
-I ran a second poll to close the discussion. This time the team voted on the proposed actions. We took forward **only the top three**. Three was the limit. If we had one change worth trying, that was enough.
+In Sprint Planning, we could still ask about a later review slot or take on less work. If we waited until Thursday to ask, we’d already done the development and had fewer choices left.
 
-The first poll gave people a chance to tell me how they felt about being there. The second gave them a say in what we did with their time afterwards.
+One team I worked with particularly liked this format. They were keen on Agile and had leaders who backed them. That support mattered when a change involved another team. We could vote to make reviews a priority. We still needed to agree on a time with the reviewer and their team.
 
-I took the action on business reviews. A note like *“Get reviews done sooner”* would have left me wondering where to start. Here’s how I’d put the action in a sprint plan:
+## Did it help?
 
-> **Owner:** Me. **When:** Before we select tickets for the upcoming sprint. **Action:** Check the SME’s planned leave and confirm how much review time they have on the days we expect to need them.
+At the next retro, the team could ask me two questions. Had I checked the reviewer’s availability? Had that made any difference to the tickets?
 
-Timing mattered as much as the number of hours. Imagine the SME has two hours free on Monday, but the work won’t be ready until Thursday. On a capacity spreadsheet, those two hours look useful. For that particular ticket, they’re worth zero.
+I could answer the first myself. For the second, we had to go back to the board.
 
-## 5. Close the retrospective: give credit and agree when to check back
+**Tickets spent less time waiting for review.** Our Definition of Done stayed the same.
 
-I made time for shout-outs. It’s easy to spend the whole conversation on the ticket that waited and miss the person who helped a colleague get another one across the line.
+That’s what a **value-stream mindset** means to me. I follow the work all the way to Done. The time a ticket spends waiting for another team counts just as much as the time it spends with mine.
 
-Before we finished, I wanted everyone to know who was taking each action and when we’d check back. The team would see my action in the very next Sprint Planning session.
+I still ask whether we can build it this sprint. Now I ask one more question:
 
-## What I changed in Sprint Planning
+> When the work is ready, will the person who needs to review it have time?
 
-I checked the SME’s availability and planned leave, even when they belonged to another team. I then included the time they could actually give us for reviews in the upcoming sprint plan.
+## My 45-minute retro plan
 
-That changed the conversation. If the review window didn’t line up with the work, we could see the problem while we still had a choice about what to take on. We didn’t have to wait for the ticket to get stuck.
+Here’s one way to split the time. I’d allow up to five extra minutes for feedback. You can open the guide below at full size.
 
-**Tickets spent less time waiting for review.** Our Definition of Done stayed the same. We changed how we planned to meet it.
+<a href="{{ '/assets/img/sprint-retrospective-facilitation.png' | relative_url }}"><img src="{{ '/assets/img/sprint-retrospective-facilitation.png' | relative_url }}" alt="A 45-minute sprint retro: 5 minutes to explain the theme, 10 to write notes, 15 to discuss them, 10 to vote on actions and 5 to close with anonymous feedback in Teams." width="1920" height="2400" loading="lazy" style="display:block;width:100%;max-width:448px;height:auto;"></a>
 
-The question I’d bring back to the next retro was simple: *We tried it. Did it help?* Checking a calendar told us we’d done the action. Looking at what happened to the tickets told us whether it was worth doing again.
-
-## How I’d split a 45-minute retro
-
-I used a timer for every stage. Here’s an example you can adapt rather than a record of the exact minutes from that session.
-
-| Stage | Timer | What I’d use the time for |
-| --- | ---: | --- |
-| Set the stage | 5 min | Run the anonymous check-in and hear what would make the session useful. |
-| Gather data | 10 min | Give everyone time to write, then group related observations. |
-| Generate insights | 15 min | Follow one recurring problem back to a decision the team can influence. |
-| Decide what to do | 10 min | Poll on possible changes. Take up to three and agree who will act. |
-| Close the retrospective | 5 min | Give shout-outs and agree when to check back. |
-
-If we spent the first 30 minutes understanding the problem, the timer still left us 15 minutes to vote, agree on owners and close the session.
-
-## What I needed from leaders
-
-I used this structure with teams willing to try a change and leaders who gave us room to act. The team could vote to involve the SME. We couldn’t vote that person’s time onto our calendar. That takes a conversation with the people who share the dependency. A leader can help by bringing those people together and backing a smaller sprint plan when review time is limited.
-
-We weren’t using SAFe at the time. Looking back, this is why [SAFe’s emphasis on synchronising planning across teams](https://framework.scaledagile.com/safe-lean-agile-principles/) resonates with me. Two teams can keep their own boards and still plan together around the outcome they share.
-
-For me, the silo starts when our planning stops at the edge of our own board.
-
-## What changed after the retro?
-
-Follow the orange arrow in the diagram. It takes us back to the person who might have picked *Prisoner* in that opening poll. If that had been me, I’d have wanted to know two things by the next retro: did anyone act on what I said, and did it make my work any easier?
-
-In our case, I could point to where we’d made room for the SME’s review in the plan. The team could tell me whether the tickets were still getting stuck.
-
-<a href="{{ '/assets/img/sprint-retrospective-feedback-loop.png' | relative_url }}"><img src="{{ '/assets/img/sprint-retrospective-feedback-loop.png' | relative_url }}" alt="Five retrospective stages lead into Sprint Planning. The orange arrow returns to the next retro to ask whether the change helped." width="1122" height="1402" loading="lazy" style="width:100%;height:auto;max-width:560px;display:block;"></a>
-
-*I adapted the five phases and the [Explorer, Shopper, Vacationer, Prisoner check-in](https://www.oreilly.com/library/view/agile-retrospectives/9781680500295/f_0028.html) from Esther Derby and Diana Larsen’s Agile Retrospectives. I’ve included an example of how to time each stage and my own approach to voting and follow-up.*
-
-**When you look at your next sprint plan, whose time do you need to finish the work, even if their name never appears on your board?**
+*I adapted the five stages and the [Explorer, Shopper, Vacationer, Prisoner exercise](https://www.oreilly.com/library/view/agile-retrospectives/9781680500295/f_0028.html) from Esther Derby and Diana Larsen’s Agile Retrospectives. I used the exercise at the end to get feedback on the session.*
